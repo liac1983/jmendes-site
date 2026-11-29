@@ -16,7 +16,7 @@ export default function MobileMenu({ locale }: Props) {
   const t = useTranslations("Nav");
 
   return (
-    <div className="lg:hidden">
+    <div className="xl:hidden">
       <button
         onClick={() => setOpen(!open)}
         aria-label="Abrir menu"
