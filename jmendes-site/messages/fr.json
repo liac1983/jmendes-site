@@ -120,7 +120,7 @@
     "project": {
       "hero": {
         "back": "Retour au Portfolio",
-        "subtitle": "Projet à {location}"
+        "subtitle": "Projet · {location}"
       },
       "overview": {
         "title": "À Propos du Projet",
