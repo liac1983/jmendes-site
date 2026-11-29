@@ -50,7 +50,7 @@ export default function Header({ locale }: Props) {
           />
         </Link>
 
-        <nav className="hidden items-center gap-10 lg:flex">
+        <nav className="hidden items-center gap-6 whitespace-nowrap xl:flex 2xl:gap-10">
           {navigation.map((item) => {
             const href = `/${locale}${item.href}`;
             const isHome = item.href === "";
@@ -60,7 +60,7 @@ export default function Header({ locale }: Props) {
               <Link
                 key={item.label}
                 href={href}
-                className={`text-[17px] transition-colors ${
+                className={`text-[16px] transition-colors 2xl:text-[17px] ${
                   isActive ? "text-gold" : "text-white hover:text-gold"
                 }`}
               >
@@ -70,7 +70,7 @@ export default function Header({ locale }: Props) {
           })}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <LanguageSwitcher locale={locale} />
         </div>
         <MobileMenu locale={locale} />
