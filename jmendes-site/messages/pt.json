@@ -83,7 +83,7 @@
   },
   "Portfolio": {
     "hero": {
-      "title": "Portfólio",
+      "title": "Portefólio",
       "subtitle": "Exemplos reais do nosso trabalho em mobiliário personalizado e projetos completos"
     },
     "filters": {
@@ -119,7 +119,7 @@
     },
     "project": {
       "hero": {
-        "back": "Voltar ao Portfólio",
+        "back": "Voltar ao Portefólio",
         "subtitle": "Projeto em {location}"
       },
       "overview": {
