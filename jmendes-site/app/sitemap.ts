@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL, locales, pagePaths } from "@/lib/site";
+import { SITE_URL, hiddenFromSearch, locales, pagePaths } from "@/lib/site";
 import { client } from "@/sanity/lib/client";
 import { localFeaturedProjects } from "@/data/featured-projects";
 import {
@@ -49,12 +49,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     : localFeaturedProjects.map((project) => project.slug);
   const details = [
     ...featured.map((slug) => `/projetos-destaque/${slug}`),
-    ...(await slugs(productLineSlugsQuery)).map((slug) => `/linhas/${slug}`),
+    ...(hiddenFromSearch.includes("linhas")
+      ? []
+      : (await slugs(productLineSlugsQuery)).map((slug) => `/linhas/${slug}`)),
     ...(await slugs(grupoRenderSlugsQuery)).map((slug) => `/renders/${slug}`),
   ];
 
   return [
-    ...Object.values(pagePaths).flatMap((path) => entries(path, path === "" ? 1 : 0.8, now)),
+    ...(Object.keys(pagePaths) as (keyof typeof pagePaths)[])
+      .filter((key) => !hiddenFromSearch.includes(key))
+      .flatMap((key) => entries(pagePaths[key], pagePaths[key] === "" ? 1 : 0.8, now)),
     ...projects.flatMap(({ slug, updatedAt }) =>
       entries(`/portfolio/${slug}`, 0.6, new Date(updatedAt))
     ),
