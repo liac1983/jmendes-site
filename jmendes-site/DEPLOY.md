@@ -75,6 +75,8 @@ O **certificado SSL (https)** é emitido automaticamente pela Vercel. Pode demor
 - [ ] Testar todas as páginas e os 4 idiomas.
 - [ ] Confirmar a partilha (Open Graph) no WhatsApp/Facebook.
 - [ ] Rever o texto da **Política de Privacidade** com o dono/jurista.
+- [ ] Preencher a **denominação legal** e o **NIF** da empresa em `lib/site.ts` (o NIF só aparece no rodapé depois de preenchido).
+- [ ] Confirmar com o dono a **entidade RAL** (está o CNIACC, de âmbito nacional; trocar em `lib/site.ts` e no texto `ral` de `messages/*.json` se houver um centro regional).
 
 ---
 

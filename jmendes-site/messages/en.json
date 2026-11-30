@@ -71,7 +71,10 @@
       },
       "contact": "Contact",
       "rights": "© 2026 J. Mendes Furniture. All rights reserved.",
-      "privacy": "Privacy Policy"
+      "privacy": "Privacy Policy",
+      "complaintsBook": "Complaints Book",
+      "nif": "VAT no.",
+      "ral": "In the event of a dispute, consumers may turn to an Alternative Dispute Resolution body: <cniacc>CNIACC – National Centre for Consumer Dispute Information and Arbitration</cniacc>. More information on the <portal>Consumer Portal</portal>."
     },
     "manifesto": {
       "eyebrow": "Our philosophy",

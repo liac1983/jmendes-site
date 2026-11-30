@@ -11,7 +11,10 @@ export const defaultLocale = "pt";
 // Dados da empresa (usados no structured data LocalBusiness e nos contactos).
 export const business = {
   name: "J. Mendes Mobiliário",
+  // A CONFIRMAR COM O DONO: denominação legal exata (ex.: "J. Mendes Mobiliário, Lda.").
   legalName: "J. Mendes Mobiliário",
+  // A PREENCHER: NIF/NIPC da empresa. Enquanto estiver vazio, não aparece no rodapé.
+  nif: "",
   email: "geral@jaimemendes.com",
   telephone: "+351255873030",
   phones: ["+351255873030", "+351933085707", "+351914332572"],
@@ -26,6 +29,12 @@ export const business = {
     "https://www.instagram.com/jmendesmobiliario/",
     "https://www.tiktok.com/@jmendes.mobiliario",
   ],
+  // Informação legal obrigatória para consumidores (DL 74/2017 e Lei 144/2015).
+  complaintsBookUrl: "https://www.livroreclamacoes.pt/Inicio/",
+  // Entidade RAL: o CNIACC tem competência supletiva para todo o país. Se o dono
+  // indicar um centro de arbitragem regional, trocar aqui e no texto "ral".
+  ralUrl: "https://www.cniacc.pt/",
+  consumerPortalUrl: "https://www.consumidor.gov.pt/",
   // Imagem usada nas pré-visualizações de partilha (Open Graph / Twitter).
   ogImage: "/images/home/hero-workshop.jpg",
   logo: "/logo.jpg",

@@ -4,6 +4,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { FaFacebookF, FaInstagram } from "react-icons/fa";
 import { FaTiktok } from "react-icons/fa6";
 import { navigation } from "@/data/navigation";
+import { business } from "@/lib/site";
 
 type Props = {
   locale: string;
@@ -127,15 +128,57 @@ export default async function Footer({ locale }: Props) {
         </div>
 
         {/* Bottom */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[var(--border)] pt-8 text-sm text-white/60 sm:flex-row">
-          <span>{t("rights")}</span>
-          <Link
-            href={`/${locale}/privacidade`}
-            className="transition-colors hover:text-gold"
-          >
-            {t("privacy")}
-          </Link>
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[var(--border)] pt-8 text-center text-sm text-white/60 sm:flex-row sm:text-left">
+          <span>
+            {t("rights")}
+            {business.nif && (
+              <>
+                {" "}
+                {business.legalName} · {t("nif")} {business.nif}
+              </>
+            )}
+          </span>
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            <a
+              href={business.complaintsBookUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors hover:text-gold"
+            >
+              {t("complaintsBook")}
+            </a>
+            <Link
+              href={`/${locale}/privacidade`}
+              className="transition-colors hover:text-gold"
+            >
+              {t("privacy")}
+            </Link>
+          </div>
         </div>
+        <p className="mt-6 text-center text-xs leading-6 text-white/40 sm:text-left">
+          {t.rich("ral", {
+            cniacc: (chunks) => (
+              <a
+                href={business.ralUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="underline underline-offset-2 hover:text-gold"
+              >
+                {chunks}
+              </a>
+            ),
+            portal: (chunks) => (
+              <a
+                href={business.consumerPortalUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="underline underline-offset-2 hover:text-gold"
+              >
+                {chunks}
+              </a>
+            ),
+          })}
+        </p>
       </div>
     </footer>
   );

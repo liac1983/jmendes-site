@@ -71,7 +71,10 @@
       },
       "contact": "Contacto",
       "rights": "© 2026 J. Mendes Mobiliario. Todos los derechos reservados.",
-      "privacy": "Política de Privacidad"
+      "privacy": "Política de Privacidad",
+      "complaintsBook": "Libro de Reclamaciones",
+      "nif": "NIF",
+      "ral": "En caso de litigio, el consumidor puede recurrir a una entidad de Resolución Alternativa de Litigios de consumo: <cniacc>CNIACC – Centro Nacional de Información y Arbitraje de Conflictos de Consumo</cniacc>. Más información en el <portal>Portal del Consumidor</portal>."
     },
     "manifesto": {
       "eyebrow": "Nuestra filosofía",

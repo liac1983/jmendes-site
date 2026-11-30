@@ -71,7 +71,10 @@
       },
       "contact": "Contact",
       "rights": "© 2026 J. Mendes Mobilier. Tous droits réservés.",
-      "privacy": "Politique de Confidentialité"
+      "privacy": "Politique de Confidentialité",
+      "complaintsBook": "Livre de réclamations",
+      "nif": "N° TVA",
+      "ral": "En cas de litige, le consommateur peut recourir à un organisme de Règlement Extrajudiciaire des Litiges de consommation : <cniacc>CNIACC – Centre national d’information et d’arbitrage des litiges de consommation</cniacc>. Plus d’informations sur le <portal>Portail du consommateur</portal>."
     },
     "manifesto": {
       "eyebrow": "Notre philosophie",
