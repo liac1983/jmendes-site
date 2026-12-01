@@ -39,6 +39,13 @@ export default function MobileMenu({ locale }: Props) {
               </Link>
             ))}
           </nav>
+          <Link
+            href={`/${locale}/orcamento`}
+            onClick={() => setOpen(false)}
+            className="mt-6 flex w-full items-center justify-center bg-[var(--gold)] px-6 py-3 font-medium text-black transition-opacity hover:opacity-90"
+          >
+            {t("requestQuote")}
+          </Link>
           <div className="mt-6 border-t border-[var(--border)] pt-5">
             <LanguageSwitcher
               locale={locale}

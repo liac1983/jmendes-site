@@ -11,7 +11,8 @@
     "catalogos": "Catálogos",
     "renders": "Proyectos 3D",
     "materials": "Materiales",
-    "quote": "Presupuesto"
+    "quote": "Presupuesto",
+    "requestQuote": "Solicitar Presupuesto"
   },
   "Home": {
     "hero": {
@@ -45,7 +46,7 @@
       "title": "Proyectos Destacados",
       "description": "Proyectos de restauración con mobiliario, acabados y ambientes personalizados",
       "category": "A Medida",
-      "viewAll": "Ver Proyectos Destacados",
+      "viewAll": "Ver todos los proyectos",
       "projects": {
         "minimalKitchen": "Cocina Moderna Minimalista",
         "islandKitchen": "Cocina con Isla Central",

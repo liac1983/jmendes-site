@@ -11,7 +11,8 @@
     "catalogos": "Catalogues",
     "renders": "3D Projects",
     "materials": "Materials",
-    "quote": "Quote"
+    "quote": "Quote",
+    "requestQuote": "Request Quote"
   },
   "Home": {
     "hero": {
@@ -45,7 +46,7 @@
       "title": "Featured Projects",
       "description": "Restaurant projects with custom furniture, finishes and tailored atmospheres",
       "category": "Custom Made",
-      "viewAll": "View Featured Projects",
+      "viewAll": "View all projects",
       "projects": {
         "minimalKitchen": "Modern Minimalist Kitchen",
         "islandKitchen": "Kitchen with Central Island",
