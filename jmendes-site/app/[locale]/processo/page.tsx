@@ -4,6 +4,7 @@ import ProcessHero from "@/components/sections/process/process-hero";
 import ProcessStep from "@/components/sections/process/process-step";
 import ProcessTimeline from "@/components/sections/process/process-timeline";
 import { processSteps } from "@/data/process";
+import ServicesCTA from "@/components/sections/services/services-cta";
 
 export async function generateMetadata({
   params,
@@ -14,7 +15,12 @@ export async function generateMetadata({
   return pageMetadata(locale, "processo");
 }
 
-export default function ProcessoPage() {
+export default async function ProcessoPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <main>
       <ProcessHero />
@@ -31,6 +37,7 @@ export default function ProcessoPage() {
       ))}
 
       <ProcessTimeline />
+      <ServicesCTA locale={locale} />
     </main>
   );
 }
