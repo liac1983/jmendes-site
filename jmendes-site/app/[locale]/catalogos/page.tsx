@@ -46,12 +46,8 @@ export default async function CatalogosPage({ params }: CatalogosPageProps) {
               {catalogos.map((catalogo) => {
                 const capaUrl = urlFor(catalogo.capa).width(600).height(800).url();
 
-                const dataFormatada = catalogo.dataPublicacao
-                  ? new Intl.DateTimeFormat(locale, {
-                      year: "numeric",
-                      month: "long",
-                    }).format(new Date(catalogo.dataPublicacao))
-                  : undefined;
+                // Só o ano: é o que aparece na capa dos catálogos (ex.: «Catálogo 2025»).
+                const dataFormatada = catalogo.dataPublicacao?.slice(0, 4);
 
                 return (
                   <CatalogCard
