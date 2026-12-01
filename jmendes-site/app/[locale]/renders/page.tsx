@@ -9,6 +9,7 @@ import { urlFor } from "@/sanity/lib/image";
 import { getLocalizedGrupoRender } from "@/lib/render-localization";
 import type { SanityGrupoRender } from "@/sanity/lib/types";
 import { getTranslations } from "next-intl/server";
+import ServicesCTA from "@/components/sections/services/services-cta";
 
 type RendersPageProps = {
   params: Promise<{ locale: string }>;
@@ -38,7 +39,7 @@ export default async function RendersPage({ params }: RendersPageProps) {
     <>
       <PageHero title={t("title")} subtitle={t("subtitle")} />
 
-      <section className="border-b border-[var(--border)] py-20 lg:py-28">
+      <section className="py-20 lg:py-28">
         <Container>
           {grupos.length === 0 ? (
             <p className="text-center text-[var(--muted)]">{t("empty")}</p>
@@ -62,6 +63,8 @@ export default async function RendersPage({ params }: RendersPageProps) {
           )}
         </Container>
       </section>
+
+      <ServicesCTA locale={locale} />
     </>
   );
 }
