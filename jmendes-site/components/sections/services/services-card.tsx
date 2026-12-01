@@ -28,6 +28,7 @@ export default function ServiceCard({
             src={image}
             alt={title}
             fill
+            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
             className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
           />
 
