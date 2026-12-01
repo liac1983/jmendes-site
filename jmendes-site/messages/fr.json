@@ -11,7 +11,8 @@
     "catalogos": "Catalogues",
     "renders": "Projets 3D",
     "materials": "Matériaux",
-    "quote": "Devis"
+    "quote": "Devis",
+    "requestQuote": "Demander un Devis"
   },
   "Home": {
     "hero": {
@@ -45,7 +46,7 @@
       "title": "Projets en Vedette",
       "description": "Projets de restauration avec mobilier, finitions et ambiances sur mesure",
       "category": "Sur Mesure",
-      "viewAll": "Voir les Projets en Vedette",
+      "viewAll": "Voir tous les projets",
       "projects": {
         "minimalKitchen": "Cuisine Moderne Minimaliste",
         "islandKitchen": "Cuisine avec Îlot Central",

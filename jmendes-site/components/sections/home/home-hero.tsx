@@ -1,8 +1,6 @@
 import { useTranslations } from "next-intl";
 import Container from "@/components/ui/container";
 import Button from "@/components/ui/button";
-import Reveal from "@/components/ui/reveal";
-import { LineReveal } from "@/components/ui/text-reveal";
 import HeroMedia from "./hero-media";
 
 type Props = {
@@ -18,28 +16,32 @@ export default function HomeHero({ locale }: Props) {
 
       <Container className="relative z-10 flex min-h-[860px] items-center">
         <div className="max-w-[720px] pt-16">
-          <LineReveal
-            as="h1"
-            trigger="mount"
-            delay={0.1}
-            className="max-w-[680px] text-6xl leading-[0.92] text-[var(--foreground)] md:text-7xl lg:text-[92px]"
-            lines={[
+          {/* Animação em CSS (não espera pelo JavaScript): no telemóvel o título
+              aparecia só depois de a página carregar o JS, 1 a 2 s depois. */}
+          <h1 className="max-w-[680px] text-6xl leading-[0.92] text-[var(--foreground)] md:text-7xl lg:text-[92px]">
+            {[
               t("titleLine1"),
               t("titleLine2"),
               t("titleLine3"),
               <span key="highlight" className="text-gold-gradient">
                 {t("titleHighlight")}
               </span>,
-            ]}
-          />
+            ].map((line, i) => (
+              <span key={i} className="block overflow-hidden pb-[0.1em]">
+                <span className="hero-line block" style={{ animationDelay: `${i * 0.06}s` }}>
+                  {line}
+                </span>
+              </span>
+            ))}
+          </h1>
 
-          <Reveal delay={0.32} viewportAmount={0.05}>
+          <div className="hero-fade" style={{ animationDelay: "0.2s" }}>
             <p className="mt-8 max-w-[760px] text-xl leading-9 text-white/90 md:text-[20px]">
               {t("description")}
             </p>
-          </Reveal>
+          </div>
 
-          <Reveal delay={0.54} viewportAmount={0.05}>
+          <div className="hero-fade" style={{ animationDelay: "0.3s" }}>
             <div className="mt-10 flex flex-wrap gap-4">
               <Button href={`/${locale}/projetos-destaque`} className="min-w-[190px]">
                 {t("ctaPrimary")}
@@ -53,7 +55,7 @@ export default function HomeHero({ locale }: Props) {
                 {t("ctaSecondary")}
               </Button>
             </div>
-          </Reveal>
+          </div>
         </div>
       </Container>
     </section>

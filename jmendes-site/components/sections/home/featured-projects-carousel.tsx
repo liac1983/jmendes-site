@@ -127,7 +127,7 @@ export default function FeaturedProjectsCarousel({
       <div className="mt-8 text-center">
         <Link
           href={viewAllHref}
-          className="editorial-link inline-flex items-center gap-3 text-2xl text-gold transition-opacity hover:opacity-80"
+          className="editorial-link inline-flex items-center gap-3 text-xl text-gold md:text-2xl transition-opacity hover:opacity-80"
         >
           {viewAllLabel}
           <span aria-hidden>→</span>
