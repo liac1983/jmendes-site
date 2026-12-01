@@ -292,7 +292,7 @@
           "title": "Installation",
           "lines": {
             "professionalAssembly": "Professional assembly",
-            "fitting": "Fitting",
+            "fitting": "Packaging and final fitting",
             "finalFinishes": "Final finishes"
           }
         }
@@ -355,10 +355,10 @@
         }
       },
       "fitting": {
-        "title": "Fitting",
-        "description": "We take care of the final adjustments so every piece is level, stable and well finished.",
+        "title": "Packaging & Final Fitting",
+        "description": "We carefully pack every piece for transport and take care of the final adjustments so it is level, stable and well finished.",
         "bullets": {
-          "finalAdjustments": "Final adjustments",
+          "finalAdjustments": "Careful packaging",
           "hardwareInstallation": "Hardware installation",
           "leveling": "Leveling",
           "finalRetouches": "Final retouches"

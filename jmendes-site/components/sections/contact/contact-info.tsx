@@ -50,7 +50,7 @@ export default function ContactInfo() {
         <h3 className="text-3xl text-white">{t("whatsapp.title")}</h3>
 
         <a
-          href="https://wa.me/351255873030"
+          href="https://wa.me/351914332572"
           target="_blank"
           rel="noreferrer"
           className="mt-6 inline-flex h-[60px] items-center gap-3 bg-[var(--gold)] px-8 text-lg font-medium text-black transition-opacity hover:opacity-90"

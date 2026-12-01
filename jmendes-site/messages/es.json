@@ -292,7 +292,7 @@
           "title": "Instalación",
           "lines": {
             "professionalAssembly": "Montaje profesional",
-            "fitting": "Ajuste final",
+            "fitting": "Embalaje y ajuste final",
             "finalFinishes": "Acabados finales"
           }
         }
@@ -355,10 +355,10 @@
         }
       },
       "fitting": {
-        "title": "Ajuste Final",
-        "description": "Realizamos los ajustes finales para que cada pieza quede nivelada, estable y bien acabada.",
+        "title": "Embalaje y Ajuste Final",
+        "description": "Embalamos cuidadosamente cada pieza para el transporte y realizamos los ajustes finales para que quede nivelada, estable y bien acabada.",
         "bullets": {
-          "finalAdjustments": "Ajustes finales",
+          "finalAdjustments": "Embalaje cuidadoso",
           "hardwareInstallation": "Instalación de herrajes",
           "leveling": "Nivelación",
           "finalRetouches": "Retoques finales"
