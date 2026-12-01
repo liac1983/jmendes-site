@@ -50,5 +50,5 @@ export const pagePaths = {
 
 export type PageKey = keyof typeof pagePaths;
 
-// Páginas fora do mapa do site e do Google (ver app/[locale]/linhas/layout.tsx).
-export const hiddenFromSearch: PageKey[] = ["linhas"];
+// Páginas fora do mapa do site e do Google (ver o layout.tsx de cada uma).
+export const hiddenFromSearch: PageKey[] = ["linhas", "materiais"];
