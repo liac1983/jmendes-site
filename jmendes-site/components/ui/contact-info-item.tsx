@@ -3,7 +3,7 @@ import { LucideIcon } from "lucide-react";
 type ContactInfoItemProps = {
   icon: LucideIcon;
   title: string;
-  lines: string[];
+  lines: (string | { text: string; href: string })[];
 };
 
 export default function ContactInfoItem({
@@ -25,7 +25,13 @@ export default function ContactInfoItem({
         <div className="mt-3 space-y-2">
           {lines.map((line, index) => (
             <p key={`${title}-${index}`} className="text-[var(--muted)]">
-              {line}
+              {typeof line === "string" ? (
+                line
+              ) : (
+                <a href={line.href} className="transition-colors hover:text-[var(--gold)]">
+                  {line.text}
+                </a>
+              )}
             </p>
           ))}
         </div>

@@ -385,7 +385,8 @@
       },
       "hours": {
         "title": "Horario",
-        "weekdays": "Lunes a Viernes: 8h - 12h",
+        "weekdays": "Lunes a viernes: 8:00 – 12:00",
+        "afternoon": "13:30 – 17:30",
         "weekend": "Sábado y Domingo: Cerrado"
       },
       "whatsapp": {
@@ -394,7 +395,7 @@
       }
     },
     "form": {
-      "title": "Solicitar Presupuesto",
+      "title": "Envíenos un mensaje",
       "subtitle": "Complete el formulario y nos pondremos en contacto en breve",
       "labels": {
         "name": "Nombre",
@@ -423,6 +424,7 @@
       "error": "No fue posible enviar el mensaje. Inténtelo de nuevo.",
       "submitting": "Enviando...",
       "submit": "Enviar Mensaje",
+      "privacyNotice": "Al enviar el formulario, sus datos se tratan de acuerdo con nuestra <link>política de privacidad</link>.",
       "tooMany": "Hemos recibido varios mensajes seguidos. Espere un poco e inténtelo de nuevo, o llámenos."
     },
     "map": {

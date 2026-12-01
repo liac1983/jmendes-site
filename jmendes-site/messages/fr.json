@@ -385,7 +385,8 @@
       },
       "hours": {
         "title": "Horaires",
-        "weekdays": "Du lundi au vendredi : 8h - 12h",
+        "weekdays": "Du lundi au vendredi : 8h00 – 12h00",
+        "afternoon": "13h30 – 17h30",
         "weekend": "Samedi et dimanche : fermé"
       },
       "whatsapp": {
@@ -394,7 +395,7 @@
       }
     },
     "form": {
-      "title": "Demander un Devis",
+      "title": "Envoyez-nous un message",
       "subtitle": "Remplissez le formulaire et nous vous contacterons bientôt",
       "labels": {
         "name": "Nom",
@@ -423,6 +424,7 @@
       "error": "Impossible d'envoyer le message. Veuillez réessayer.",
       "submitting": "Envoi...",
       "submit": "Envoyer le Message",
+      "privacyNotice": "En envoyant ce formulaire, vos données sont traitées conformément à notre <link>politique de confidentialité</link>.",
       "tooMany": "Nous avons reçu plusieurs messages à la suite. Patientez un peu et réessayez, ou appelez-nous."
     },
     "map": {
