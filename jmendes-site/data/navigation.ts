@@ -6,7 +6,8 @@ export const navigation = [
   { label: "portfolio", href: "/projetos-destaque" },
   { label: "works", href: "/portfolio" },
   { label: "services", href: "/servicos" },
-  { label: "materials", href: "/materiais" },
+  // Materiais escondido até haver catálogo no Sanity (ver app/[locale]/materiais/layout.tsx).
+  // { label: "materials", href: "/materiais" },
   { label: "catalogos", href: "/catalogos" },
   { label: "renders", href: "/renders" },
   { label: "contact", href: "/contacto" },
