@@ -5,6 +5,7 @@ import StorySection from "@/components/sections/about/story-section";
 import MissionVisionValues from "@/components/sections/about/mission-vision-values";
 import CoreValuesGrid from "@/components/sections/about/core-values-grid";
 import StatsSection from "@/components/sections/about/stats-section";
+import ServicesCTA from "@/components/sections/services/services-cta";
 
 export async function generateMetadata({
   params,
@@ -15,7 +16,12 @@ export async function generateMetadata({
   return pageMetadata(locale, "sobre");
 }
 
-export default function SobrePage() {
+export default async function SobrePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <main>
       <AboutHero />
@@ -23,6 +29,7 @@ export default function SobrePage() {
       <MissionVisionValues />
       <CoreValuesGrid />
       <StatsSection />
+      <ServicesCTA locale={locale} />
     </main>
   );
 }
