@@ -385,7 +385,8 @@
       },
       "hours": {
         "title": "Opening Hours",
-        "weekdays": "Monday to Friday: 8am - 12pm",
+        "weekdays": "Monday to Friday: 8:00am – 12:00pm",
+        "afternoon": "1:30pm – 5:30pm",
         "weekend": "Saturday and Sunday: Closed"
       },
       "whatsapp": {
@@ -394,7 +395,7 @@
       }
     },
     "form": {
-      "title": "Request a Quote",
+      "title": "Send us a message",
       "subtitle": "Fill out the form and we will contact you shortly",
       "labels": {
         "name": "Name",
@@ -423,6 +424,7 @@
       "error": "We could not send the message. Please try again.",
       "submitting": "Sending...",
       "submit": "Send Message",
+      "privacyNotice": "By sending this form, your data will be processed in accordance with our <link>privacy policy</link>.",
       "tooMany": "We received several messages in a row. Please wait a little and try again, or call us."
     },
     "map": {

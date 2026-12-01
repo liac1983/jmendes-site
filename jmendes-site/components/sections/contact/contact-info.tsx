@@ -15,16 +15,16 @@ export default function ContactInfo() {
         icon={Phone}
         title={t("phone.title")}
         lines={[
-          "+351 255 873 030",
-          "+351 933 085 707",
-          "+351 914 332 572",
+          { text: "+351 255 873 030", href: "tel:+351255873030" },
+          { text: "+351 933 085 707", href: "tel:+351933085707" },
+          { text: "+351 914 332 572", href: "tel:+351914332572" },
         ]}
       />
 
       <ContactInfoItem
         icon={Mail}
         title={t("email.title")}
-        lines={["geral@jaimemendes.com"]}
+        lines={[{ text: "geral@jaimemendes.com", href: "mailto:geral@jaimemendes.com" }]}
       />
 
       <ContactInfoItem
@@ -41,7 +41,7 @@ export default function ContactInfo() {
         title={t("hours.title")}
         lines={[
           t("hours.weekdays"),
-          "13:30h - 17:30h",
+          t("hours.afternoon"),
           t("hours.weekend"),
         ]}
       />

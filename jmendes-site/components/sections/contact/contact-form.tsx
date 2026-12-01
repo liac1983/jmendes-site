@@ -3,12 +3,14 @@
 import { useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Send } from "lucide-react";
-import { useTranslations } from "next-intl";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { createContactSchema, type ContactFormData } from "@/lib/contact-schema";
 
 export default function ContactForm() {
   const t = useTranslations("Contact.form");
+  const locale = useLocale();
   const validationT = useTranslations("Contact.form.validation");
   const honeypot = useRef<HTMLInputElement>(null);
   const requestId = useRef<string | null>(null);
@@ -188,6 +190,16 @@ export default function ContactForm() {
           <Send className="h-5 w-5" />
           {isSubmitting ? t("submitting") : t("submit")}
         </button>
+
+        <p className="text-sm text-[var(--muted)]">
+          {t.rich("privacyNotice", {
+            link: (chunks) => (
+              <Link href={`/${locale}/privacidade`} className="text-[var(--gold)] underline underline-offset-2">
+                {chunks}
+              </Link>
+            ),
+          })}
+        </p>
       </form>
     </div>
   );

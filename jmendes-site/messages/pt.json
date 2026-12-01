@@ -385,7 +385,8 @@
       },
       "hours": {
         "title": "Horário",
-        "weekdays": "Segunda a Sexta: 8h - 12h",
+        "weekdays": "Segunda a sexta: 8h00 – 12h00",
+        "afternoon": "13h30 – 17h30",
         "weekend": "Sábado e Domingo: Encerrado"
       },
       "whatsapp": {
@@ -394,7 +395,7 @@
       }
     },
     "form": {
-      "title": "Pedir Orçamento",
+      "title": "Envie-nos uma mensagem",
       "subtitle": "Preencha o formulário e entraremos em contacto em breve",
       "labels": {
         "name": "Nome",
@@ -423,6 +424,7 @@
       "error": "Não foi possível enviar a mensagem. Tente novamente.",
       "submitting": "A enviar...",
       "submit": "Enviar Mensagem",
+      "privacyNotice": "Ao enviar, os seus dados são tratados de acordo com a <link>política de privacidade</link>.",
       "tooMany": "Recebemos várias mensagens seguidas. Aguarde um pouco e tente novamente, ou ligue-nos."
     },
     "map": {
