@@ -42,7 +42,7 @@ export const projects: Project[] = [
       "/images/portfolio/cozinha-moderna/2.jpg",
       "/images/portfolio/cozinha-moderna/3.jpg",
     ],
-    instagramUrl: "https://www.instagram.com/jmendesmobiliario/",
+    instagramUrl: "https://www.instagram.com/jmendesmobiliario_/",
   },
 ];
 
