@@ -101,7 +101,7 @@ export default async function Footer({ locale }: Props) {
                 </a>
 
                 <a
-                  href="https://www.instagram.com/jmendesmobiliario/"
+                  href="https://www.instagram.com/jmendesmobiliario_/"
                   target="_blank"
                   rel="noreferrer"
                   className="text-white/70 hover:text-gold"

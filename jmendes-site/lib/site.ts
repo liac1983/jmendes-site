@@ -23,7 +23,7 @@ export const business = {
   },
   social: [
     "https://www.facebook.com/jmendes.mobiliario.9/",
-    "https://www.instagram.com/jmendesmobiliario/",
+    "https://www.instagram.com/jmendesmobiliario_/",
     "https://www.tiktok.com/@jmendes.mobiliario",
   ],
   // Imagem usada nas pré-visualizações de partilha (Open Graph / Twitter).
